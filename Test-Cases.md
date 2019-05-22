@@ -1,5 +1,5 @@
 ## Test Case 1 - Add product to shopping cart
-* Steps: Add an product to an empty shopping cart
+* Steps: Add a product to an empty shopping cart
 * Results: Product has been added to shopping cart
 
 ## Test Case 2 - Remove product from shopping cart
