@@ -41,3 +41,7 @@
 ## Test Case 11 - Update product quantity to less than zero
 * Steps: Attempt to remove more products from shopping cart than have been added
 * Results: A shopping cart cannot have fewer than zero products
+
+## Test Case 12 - Place an order
+* Steps: Complete an order
+* Results: Shopping cart is cleared and order is placed in database
